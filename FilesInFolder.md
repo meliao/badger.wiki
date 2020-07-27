@@ -23,7 +23,11 @@ This example creates an argument named `argument_3`, which searches through the 
  - **folder**: Specifies the folder to search
  - **regexp_filter**: If regexp_filter is specified, filenames will be matched to the regexp and only matching filenames will be added to the argument list.
  - **prefix**: (Optional) specifies a prefix for the argument value, usually some type of command-line flag
- - **metadata_rules**: (Optional)
+ - **metadata_rules**: (Optional) applicable metadata rules are
+    - `!ExtractFromFileNameRegexpMetadata`
 
 
 ## Special Metadata Operations
+
+ - **!ExtractFromFileNameRegexpMetadata**: If one or more regexp capture groups are included in `regexp_filter`, then these capture groups can be saved in the metadata. Specify a name key for each capture group in the `paths` option. 
+ 
